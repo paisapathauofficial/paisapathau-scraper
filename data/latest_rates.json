@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T00:09:38.976817Z",
+  "last_updated": "2027-01-01T07:29:45.792048Z",
   "send_amount": 1000,
   "send_currency": "various \u2192 NPR",
   "total_corridors": 25,
@@ -12,11 +12,11 @@
       "mid_market_rate": "N/A",
       "mid_market_receive": "N/A",
       "best_provider": "Wise",
-      "best_send_rate": 96.875,
-      "best_receive_amount": 95157.0,
-      "best_fee": 17.73,
+      "best_send_rate": 97.0266,
+      "best_receive_amount": 94989.0,
+      "best_fee": 21.0,
       "send_amount": 1000,
-      "last_updated": "2027-01-01T00:09:38.976817Z"
+      "last_updated": "2027-01-01T07:29:45.792048Z"
     },
     {
       "from_currency": "USD",
@@ -26,11 +26,11 @@
       "mid_market_rate": "N/A",
       "mid_market_receive": "N/A",
       "best_provider": "Wise",
-      "best_send_rate": 149.545,
-      "best_receive_amount": 146822.0,
-      "best_fee": 18.21,
+      "best_send_rate": 149.93,
+      "best_receive_amount": 146707.0,
+      "best_fee": 21.5,
       "send_amount": 1000,
-      "last_updated": "2027-01-01T00:09:38.976817Z"
+      "last_updated": "2027-01-01T07:29:45.792048Z"
     },
     {
       "from_currency": "GBP",
@@ -40,11 +40,11 @@
       "mid_market_rate": "N/A",
       "mid_market_receive": "N/A",
       "best_provider": "Wise",
-      "best_send_rate": 189.571,
-      "best_receive_amount": 187065.0,
-      "best_fee": 13.22,
+      "best_send_rate": 190.059,
+      "best_receive_amount": 186919.0,
+      "best_fee": 16.52,
       "send_amount": 1000,
-      "last_updated": "2027-01-01T00:09:38.976817Z"
+      "last_updated": "2027-01-01T07:29:45.792048Z"
     },
     {
       "from_currency": "CAD",
@@ -54,11 +54,11 @@
       "mid_market_rate": "N/A",
       "mid_market_receive": "N/A",
       "best_provider": "Wise",
-      "best_send_rate": 103.379,
-      "best_receive_amount": 101585.0,
-      "best_fee": 17.35,
+      "best_send_rate": 103.632,
+      "best_receive_amount": 101494.0,
+      "best_fee": 20.63,
       "send_amount": 1000,
-      "last_updated": "2027-01-01T00:09:38.976817Z"
+      "last_updated": "2027-01-01T07:29:45.792048Z"
     },
     {
       "from_currency": "NZD",
@@ -68,11 +68,11 @@
       "mid_market_rate": "N/A",
       "mid_market_receive": "N/A",
       "best_provider": "Wise",
-      "best_send_rate": 79.5282,
-      "best_receive_amount": 78327.0,
-      "best_fee": 15.1,
+      "best_send_rate": 79.7367,
+      "best_receive_amount": 78270.0,
+      "best_fee": 18.39,
       "send_amount": 1000,
-      "last_updated": "2027-01-01T00:09:38.976817Z"
+      "last_updated": "2027-01-01T07:29:45.792048Z"
     },
     {
       "from_currency": "EUR",
@@ -82,11 +82,11 @@
       "mid_market_rate": "N/A",
       "mid_market_receive": "N/A",
       "best_provider": "Wise",
-      "best_send_rate": 157.635,
-      "best_receive_amount": 155466.0,
-      "best_fee": 13.76,
+      "best_send_rate": 158.041,
+      "best_receive_amount": 155343.0,
+      "best_fee": 17.07,
       "send_amount": 1000,
-      "last_updated": "2027-01-01T00:09:38.976817Z"
+      "last_updated": "2027-01-01T07:29:45.792048Z"
     },
     {
       "from_currency": "AED",
@@ -96,11 +96,11 @@
       "mid_market_rate": "N/A",
       "mid_market_receive": "N/A",
       "best_provider": "Wise",
-      "best_send_rate": 40.7174,
-      "best_receive_amount": 39959.0,
-      "best_fee": 18.62,
+      "best_send_rate": 40.8189,
+      "best_receive_amount": 39909.0,
+      "best_fee": 22.3,
       "send_amount": 1000,
-      "last_updated": "2027-01-01T00:09:38.976817Z"
+      "last_updated": "2027-01-01T07:29:45.792048Z"
     },
     {
       "from_currency": "SAR",
@@ -114,7 +114,7 @@
       "best_receive_amount": "N/A",
       "best_fee": "N/A",
       "send_amount": 1000,
-      "last_updated": "2027-01-01T00:09:38.976817Z"
+      "last_updated": "2027-01-01T07:29:45.792048Z"
     },
     {
       "from_currency": "QAR",
@@ -128,7 +128,7 @@
       "best_receive_amount": "N/A",
       "best_fee": "N/A",
       "send_amount": 1000,
-      "last_updated": "2027-01-01T00:09:38.976817Z"
+      "last_updated": "2027-01-01T07:29:45.792048Z"
     },
     {
       "from_currency": "KWD",
@@ -142,7 +142,7 @@
       "best_receive_amount": "N/A",
       "best_fee": "N/A",
       "send_amount": 1000,
-      "last_updated": "2027-01-01T00:09:38.976817Z"
+      "last_updated": "2027-01-01T07:29:45.792048Z"
     },
     {
       "from_currency": "BHD",
@@ -156,7 +156,7 @@
       "best_receive_amount": "N/A",
       "best_fee": "N/A",
       "send_amount": 1000,
-      "last_updated": "2027-01-01T00:09:38.976817Z"
+      "last_updated": "2027-01-01T07:29:45.792048Z"
     },
     {
       "from_currency": "OMR",
@@ -170,7 +170,7 @@
       "best_receive_amount": "N/A",
       "best_fee": "N/A",
       "send_amount": 1000,
-      "last_updated": "2027-01-01T00:09:38.976817Z"
+      "last_updated": "2027-01-01T07:29:45.792048Z"
     },
     {
       "from_currency": "JPY",
@@ -180,11 +180,11 @@
       "mid_market_rate": "N/A",
       "mid_market_receive": "N/A",
       "best_provider": "Wise",
-      "best_send_rate": 0.9178,
-      "best_receive_amount": 639.0,
-      "best_fee": 304.0,
+      "best_send_rate": 0.9199,
+      "best_receive_amount": 638.0,
+      "best_fee": 306.0,
       "send_amount": 1000,
-      "last_updated": "2027-01-01T00:09:38.976817Z"
+      "last_updated": "2027-01-01T07:29:45.792048Z"
     },
     {
       "from_currency": "KRW",
@@ -198,7 +198,7 @@
       "best_receive_amount": "N/A",
       "best_fee": "N/A",
       "send_amount": 1000,
-      "last_updated": "2027-01-01T00:09:38.976817Z"
+      "last_updated": "2027-01-01T07:29:45.792048Z"
     },
     {
       "from_currency": "MYR",
@@ -208,11 +208,11 @@
       "mid_market_rate": "N/A",
       "mid_market_receive": "N/A",
       "best_provider": "Wise",
-      "best_send_rate": 35.7906,
-      "best_receive_amount": 34952.0,
-      "best_fee": 23.42,
+      "best_send_rate": 35.8972,
+      "best_receive_amount": 34939.0,
+      "best_fee": 26.68,
       "send_amount": 1000,
-      "last_updated": "2027-01-01T00:09:38.976817Z"
+      "last_updated": "2027-01-01T07:29:45.792048Z"
     },
     {
       "from_currency": "SGD",
@@ -222,11 +222,11 @@
       "mid_market_rate": "N/A",
       "mid_market_receive": "N/A",
       "best_provider": "Wise",
-      "best_send_rate": 114.669,
-      "best_receive_amount": 112661.0,
-      "best_fee": 17.51,
+      "best_send_rate": 114.964,
+      "best_receive_amount": 112575.0,
+      "best_fee": 20.78,
       "send_amount": 1000,
-      "last_updated": "2027-01-01T00:09:38.976817Z"
+      "last_updated": "2027-01-01T07:29:45.792048Z"
     },
     {
       "from_currency": "HKD",
@@ -240,7 +240,7 @@
       "best_receive_amount": "N/A",
       "best_fee": "N/A",
       "send_amount": 1000,
-      "last_updated": "2027-01-01T00:09:38.976817Z"
+      "last_updated": "2027-01-01T07:29:45.792048Z"
     },
     {
       "from_currency": "CHF",
@@ -250,11 +250,11 @@
       "mid_market_rate": "N/A",
       "mid_market_receive": "N/A",
       "best_provider": "Wise",
-      "best_send_rate": 170.977,
-      "best_receive_amount": 168824.0,
-      "best_fee": 12.59,
+      "best_send_rate": 171.417,
+      "best_receive_amount": 168690.0,
+      "best_fee": 15.91,
       "send_amount": 1000,
-      "last_updated": "2027-01-01T00:09:38.976817Z"
+      "last_updated": "2027-01-01T07:29:45.792048Z"
     },
     {
       "from_currency": "SEK",
@@ -264,11 +264,11 @@
       "mid_market_rate": "N/A",
       "mid_market_receive": "N/A",
       "best_provider": "Wise",
-      "best_send_rate": 14.0382,
-      "best_receive_amount": 13630.0,
-      "best_fee": 29.07,
+      "best_send_rate": 14.0744,
+      "best_receive_amount": 13619.0,
+      "best_fee": 32.33,
       "send_amount": 1000,
-      "last_updated": "2027-01-01T00:09:38.976817Z"
+      "last_updated": "2027-01-01T07:29:45.792048Z"
     },
     {
       "from_currency": "NOK",
@@ -278,11 +278,11 @@
       "mid_market_rate": "N/A",
       "mid_market_receive": "N/A",
       "best_provider": "Wise",
-      "best_send_rate": 14.8877,
-      "best_receive_amount": 14505.0,
-      "best_fee": 25.71,
+      "best_send_rate": 14.926,
+      "best_receive_amount": 14493.0,
+      "best_fee": 28.98,
       "send_amount": 1000,
-      "last_updated": "2027-01-01T00:09:38.976817Z"
+      "last_updated": "2027-01-01T07:29:45.792048Z"
     },
     {
       "from_currency": "DKK",
@@ -296,7 +296,7 @@
       "best_receive_amount": "N/A",
       "best_fee": "N/A",
       "send_amount": 1000,
-      "last_updated": "2027-01-01T00:09:38.976817Z"
+      "last_updated": "2027-01-01T07:29:45.792048Z"
     },
     {
       "from_currency": "INR",
@@ -310,7 +310,7 @@
       "best_receive_amount": "N/A",
       "best_fee": "N/A",
       "send_amount": 1000,
-      "last_updated": "2027-01-01T00:09:38.976817Z"
+      "last_updated": "2027-01-01T07:29:45.792048Z"
     },
     {
       "from_currency": "THB",
@@ -324,7 +324,7 @@
       "best_receive_amount": "N/A",
       "best_fee": "N/A",
       "send_amount": 1000,
-      "last_updated": "2027-01-01T00:09:38.976817Z"
+      "last_updated": "2027-01-01T07:29:45.792048Z"
     },
     {
       "from_currency": "ISK",
@@ -338,7 +338,7 @@
       "best_receive_amount": "N/A",
       "best_fee": "N/A",
       "send_amount": 1000,
-      "last_updated": "2027-01-01T00:09:38.976817Z"
+      "last_updated": "2027-01-01T07:29:45.792048Z"
     },
     {
       "from_currency": "ILS",
@@ -352,7 +352,7 @@
       "best_receive_amount": "N/A",
       "best_fee": "N/A",
       "send_amount": 1000,
-      "last_updated": "2027-01-01T00:09:38.976817Z"
+      "last_updated": "2027-01-01T07:29:45.792048Z"
     }
   ],
   "all_rates": [
@@ -360,169 +360,169 @@
       "provider": "Wise",
       "from_currency": "AUD",
       "to_currency": "NPR",
-      "exchange_rate": 96.875,
+      "exchange_rate": 97.0266,
       "send_amount": 1000,
-      "fee": 17.73,
-      "net_send": 982.27,
-      "receive_amount": 95157.0,
+      "fee": 21.0,
+      "net_send": 979.0,
+      "receive_amount": 94989.0,
       "source": "quote",
-      "timestamp": "2027-01-01T00:09:34.521613Z",
+      "timestamp": "2027-01-01T07:29:40.370391Z",
       "status": "ok"
     },
     {
       "provider": "Wise",
       "from_currency": "USD",
       "to_currency": "NPR",
-      "exchange_rate": 149.545,
+      "exchange_rate": 149.93,
       "send_amount": 1000,
-      "fee": 18.21,
-      "net_send": 981.79,
-      "receive_amount": 146822.0,
+      "fee": 21.5,
+      "net_send": 978.5,
+      "receive_amount": 146707.0,
       "source": "quote",
-      "timestamp": "2027-01-01T00:09:34.714400Z",
+      "timestamp": "2027-01-01T07:29:40.619118Z",
       "status": "ok"
     },
     {
       "provider": "Wise",
       "from_currency": "GBP",
       "to_currency": "NPR",
-      "exchange_rate": 189.571,
+      "exchange_rate": 190.059,
       "send_amount": 1000,
-      "fee": 13.22,
-      "net_send": 986.78,
-      "receive_amount": 187065.0,
+      "fee": 16.52,
+      "net_send": 983.48,
+      "receive_amount": 186919.0,
       "source": "quote",
-      "timestamp": "2027-01-01T00:09:34.903321Z",
+      "timestamp": "2027-01-01T07:29:40.890050Z",
       "status": "ok"
     },
     {
       "provider": "Wise",
       "from_currency": "CAD",
       "to_currency": "NPR",
-      "exchange_rate": 103.379,
+      "exchange_rate": 103.632,
       "send_amount": 1000,
-      "fee": 17.35,
-      "net_send": 982.65,
-      "receive_amount": 101585.0,
+      "fee": 20.63,
+      "net_send": 979.37,
+      "receive_amount": 101494.0,
       "source": "quote",
-      "timestamp": "2027-01-01T00:09:35.131346Z",
+      "timestamp": "2027-01-01T07:29:41.108383Z",
       "status": "ok"
     },
     {
       "provider": "Wise",
       "from_currency": "NZD",
       "to_currency": "NPR",
-      "exchange_rate": 79.5282,
+      "exchange_rate": 79.7367,
       "send_amount": 1000,
-      "fee": 15.1,
-      "net_send": 984.9,
-      "receive_amount": 78327.0,
+      "fee": 18.39,
+      "net_send": 981.61,
+      "receive_amount": 78270.0,
       "source": "quote",
-      "timestamp": "2027-01-01T00:09:35.325620Z",
+      "timestamp": "2027-01-01T07:29:41.335869Z",
       "status": "ok"
     },
     {
       "provider": "Wise",
       "from_currency": "EUR",
       "to_currency": "NPR",
-      "exchange_rate": 157.635,
+      "exchange_rate": 158.041,
       "send_amount": 1000,
-      "fee": 13.76,
-      "net_send": 986.24,
-      "receive_amount": 155466.0,
+      "fee": 17.07,
+      "net_send": 982.93,
+      "receive_amount": 155343.0,
       "source": "quote",
-      "timestamp": "2027-01-01T00:09:35.508726Z",
+      "timestamp": "2027-01-01T07:29:41.541428Z",
       "status": "ok"
     },
     {
       "provider": "Wise",
       "from_currency": "AED",
       "to_currency": "NPR",
-      "exchange_rate": 40.7174,
+      "exchange_rate": 40.8189,
       "send_amount": 1000,
-      "fee": 18.62,
-      "net_send": 981.38,
-      "receive_amount": 39959.0,
+      "fee": 22.3,
+      "net_send": 977.7,
+      "receive_amount": 39909.0,
       "source": "quote",
-      "timestamp": "2027-01-01T00:09:35.696674Z",
+      "timestamp": "2027-01-01T07:29:41.756432Z",
       "status": "ok"
     },
     {
       "provider": "Wise",
       "from_currency": "JPY",
       "to_currency": "NPR",
-      "exchange_rate": 0.9178,
+      "exchange_rate": 0.9199,
       "send_amount": 1000,
-      "fee": 304.0,
-      "net_send": 696.0,
-      "receive_amount": 639.0,
+      "fee": 306.0,
+      "net_send": 694.0,
+      "receive_amount": 638.0,
       "source": "quote",
-      "timestamp": "2027-01-01T00:09:36.953104Z",
+      "timestamp": "2027-01-01T07:29:43.543606Z",
       "status": "ok"
     },
     {
       "provider": "Wise",
       "from_currency": "SGD",
       "to_currency": "NPR",
-      "exchange_rate": 114.669,
+      "exchange_rate": 114.964,
       "send_amount": 1000,
-      "fee": 17.51,
-      "net_send": 982.49,
-      "receive_amount": 112661.0,
+      "fee": 20.78,
+      "net_send": 979.22,
+      "receive_amount": 112575.0,
       "source": "quote",
-      "timestamp": "2027-01-01T00:09:37.147063Z",
+      "timestamp": "2027-01-01T07:29:43.769548Z",
       "status": "ok"
     },
     {
       "provider": "Wise",
       "from_currency": "CHF",
       "to_currency": "NPR",
-      "exchange_rate": 170.977,
+      "exchange_rate": 171.417,
       "send_amount": 1000,
-      "fee": 12.59,
-      "net_send": 987.41,
-      "receive_amount": 168824.0,
+      "fee": 15.91,
+      "net_send": 984.09,
+      "receive_amount": 168690.0,
       "source": "quote",
-      "timestamp": "2027-01-01T00:09:37.333286Z",
+      "timestamp": "2027-01-01T07:29:43.976620Z",
       "status": "ok"
     },
     {
       "provider": "Wise",
       "from_currency": "SEK",
       "to_currency": "NPR",
-      "exchange_rate": 14.0382,
+      "exchange_rate": 14.0744,
       "send_amount": 1000,
-      "fee": 29.07,
-      "net_send": 970.93,
-      "receive_amount": 13630.0,
+      "fee": 32.33,
+      "net_send": 967.67,
+      "receive_amount": 13619.0,
       "source": "quote",
-      "timestamp": "2027-01-01T00:09:37.519497Z",
+      "timestamp": "2027-01-01T07:29:44.195526Z",
       "status": "ok"
     },
     {
       "provider": "Wise",
       "from_currency": "NOK",
       "to_currency": "NPR",
-      "exchange_rate": 14.8877,
+      "exchange_rate": 14.926,
       "send_amount": 1000,
-      "fee": 25.71,
-      "net_send": 974.29,
-      "receive_amount": 14505.0,
+      "fee": 28.98,
+      "net_send": 971.02,
+      "receive_amount": 14493.0,
       "source": "quote",
-      "timestamp": "2027-01-01T00:09:37.710261Z",
+      "timestamp": "2027-01-01T07:29:44.411424Z",
       "status": "ok"
     },
     {
       "provider": "Wise",
       "from_currency": "MYR",
       "to_currency": "NPR",
-      "exchange_rate": 35.7906,
+      "exchange_rate": 35.8972,
       "send_amount": 1000,
-      "fee": 23.42,
-      "net_send": 976.58,
-      "receive_amount": 34952.0,
+      "fee": 26.68,
+      "net_send": 973.32,
+      "receive_amount": 34939.0,
       "source": "quote",
-      "timestamp": "2027-01-01T00:09:37.932607Z",
+      "timestamp": "2027-01-01T07:29:44.625658Z",
       "status": "ok"
     }
   ]
